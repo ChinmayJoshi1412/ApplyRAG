@@ -7,20 +7,8 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from pathlib import Path
 from sentence_transformers import SentenceTransformer
 from init_chroma import collection, client
+from init_embedder import init_embedding_model
 import hashlib
-
-
-def init_embedding_model(model_name="all-MiniLM-L6-v2"):
-    """
-    Initialize the embedding model.
-
-    Args:
-        model_name (str): Name of the embedding model to use.
-
-    Returns:
-        SentenceTransformer: Initialized embedding model.
-    """
-    return SentenceTransformer(model_name)
 
 def _has_images(page):
     """Return whether a pypdf page contains embedded images."""
