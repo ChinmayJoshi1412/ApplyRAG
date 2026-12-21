@@ -140,7 +140,11 @@ def create_embeddings(texts, model):
         texts (list[str]): List of texts to embed.
         model_name (str): Name of the embedding model to use.
     """
-    embeddings = model.encode(texts, convert_to_tensor=True)
+    embeddings = model.encode(
+        texts,
+        convert_to_tensor=True,
+        normalize_embeddings=True,
+    )
     return embeddings
 
 def ingestion():
@@ -158,10 +162,11 @@ def ingestion():
 
     extracted_text = load_documents(files)  # Call the load_documents function to extract text from documents
     print(f"Extracted text from {len(extracted_text)} documents.")
-    chunk_size = 500  # Define the chunk size for splitting text
+    chunk_size = 500
+    chunk_overlap = 50
     text_splitter = RecursiveCharacterTextSplitter(
         chunk_size=chunk_size,
-        chunk_overlap=0
+        chunk_overlap=chunk_overlap,
     )
     for doc_name, text in extracted_text.items():
         chunks = text_splitter.split_text(text)

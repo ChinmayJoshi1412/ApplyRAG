@@ -1,0 +1,531 @@
+[
+  {
+    "model": "multi-qa-MiniLM-L6-cos-v1",
+    "technique": "sentence",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "chunks": 971,
+    "recall": 0.8666666666666667,
+    "hits": 13,
+    "answerable": 15,
+    "misses": [
+      {
+        "question": "What is my date of birth?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "20BAI10133_ GRADE SHEET.pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf"
+        ]
+      },
+      {
+        "question": "What is my email address?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "Capstone Project Phase-2 Report (Chinmay Joshi).pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "BAAI/bge-small-en-v1.5",
+    "technique": "recursive",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "chunks": 880,
+    "recall": 0.8666666666666667,
+    "hits": 13,
+    "answerable": 15,
+    "misses": [
+      {
+        "question": "What are my passing marks in Class X?",
+        "expected": "Class X - mark sheet (Chinmay Joshi).pdf",
+        "returned": [
+          "Class XII - mark sheet (Chinmay Joshi).pdf",
+          "20BAI10133 TRANSCRIPT.pdf",
+          "Chinmay Varad Joshi (Europass CV).pdf",
+          "Class XII - Passing Certificate (Chinmay Joshi).pdf",
+          "UG - Curriculum - final.pdf"
+        ]
+      },
+      {
+        "question": "What is my date of birth?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - Transfer Certificate (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "BAAI/bge-small-en-v1.5",
+    "technique": "character",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "chunks": 868,
+    "recall": 0.8666666666666667,
+    "hits": 13,
+    "answerable": 15,
+    "misses": [
+      {
+        "question": "What are my passing marks in Class X?",
+        "expected": "Class X - mark sheet (Chinmay Joshi).pdf",
+        "returned": [
+          "20BAI10133 TRANSCRIPT.pdf",
+          "Class XII - mark sheet (Chinmay Joshi).pdf",
+          "UG - Curriculum - final.pdf",
+          "Class XII - Passing Certificate (Chinmay Joshi).pdf",
+          "20BAI10133 TRANSCRIPT.pdf"
+        ]
+      },
+      {
+        "question": "What is my date of birth?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - Transfer Certificate (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "UG - Transfer Certificate (Chinmay Joshi).pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "BAAI/bge-small-en-v1.5",
+    "technique": "paragraph",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "chunks": 875,
+    "recall": 0.8666666666666667,
+    "hits": 13,
+    "answerable": 15,
+    "misses": [
+      {
+        "question": "What are my passing marks in Class X?",
+        "expected": "Class X - mark sheet (Chinmay Joshi).pdf",
+        "returned": [
+          "Class XII - mark sheet (Chinmay Joshi).pdf",
+          "20BAI10133 TRANSCRIPT.pdf",
+          "Chinmay Varad Joshi (Europass CV).pdf",
+          "Class XII - Passing Certificate (Chinmay Joshi).pdf",
+          "UG - Curriculum - final.pdf"
+        ]
+      },
+      {
+        "question": "What is my date of birth?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - Transfer Certificate (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "all-MiniLM-L6-v2",
+    "technique": "recursive",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "chunks": 880,
+    "recall": 0.8,
+    "hits": 12,
+    "answerable": 15,
+    "misses": [
+      {
+        "question": "What was my role at Incedo?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - Curriculum - final.pdf",
+          "Capstone Project Phase-2 Report (Chinmay Joshi).pdf",
+          "UG - Curriculum - final.pdf",
+          "Class X - mark sheet (Chinmay Joshi).pdf",
+          "UG - Curriculum - final.pdf"
+        ]
+      },
+      {
+        "question": "What are my passing marks in Class X?",
+        "expected": "Class X - mark sheet (Chinmay Joshi).pdf",
+        "returned": [
+          "Class XII - mark sheet (Chinmay Joshi).pdf",
+          "20BAI10133 TRANSCRIPT.pdf",
+          "UG - Curriculum - final.pdf",
+          "Class XII - Passing Certificate (Chinmay Joshi).pdf",
+          "Class XII - mark sheet (Chinmay Joshi).pdf"
+        ]
+      },
+      {
+        "question": "What is my date of birth?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "Class XII - Passing Certificate (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "20BAI10133_ GRADE SHEET.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "all-MiniLM-L6-v2",
+    "technique": "character",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "chunks": 868,
+    "recall": 0.8,
+    "hits": 12,
+    "answerable": 15,
+    "misses": [
+      {
+        "question": "What was my role at Incedo?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - Curriculum - final.pdf",
+          "Class X - mark sheet (Chinmay Joshi).pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf"
+        ]
+      },
+      {
+        "question": "What are my passing marks in Class X?",
+        "expected": "Class X - mark sheet (Chinmay Joshi).pdf",
+        "returned": [
+          "20BAI10133 TRANSCRIPT.pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Transfer Certificate (Chinmay Joshi).pdf",
+          "Class XII - mark sheet (Chinmay Joshi).pdf",
+          "Class XII - mark sheet (Chinmay Joshi).pdf"
+        ]
+      },
+      {
+        "question": "What is my date of birth?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "20BAI10133_ GRADE SHEET.pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "all-MiniLM-L6-v2",
+    "technique": "paragraph",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "chunks": 875,
+    "recall": 0.8,
+    "hits": 12,
+    "answerable": 15,
+    "misses": [
+      {
+        "question": "What was my role at Incedo?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - Curriculum - final.pdf",
+          "Capstone Project Phase-2 Report (Chinmay Joshi).pdf",
+          "UG - Curriculum - final.pdf",
+          "Class X - mark sheet (Chinmay Joshi).pdf",
+          "UG - Curriculum - final.pdf"
+        ]
+      },
+      {
+        "question": "What are my passing marks in Class X?",
+        "expected": "Class X - mark sheet (Chinmay Joshi).pdf",
+        "returned": [
+          "Class XII - mark sheet (Chinmay Joshi).pdf",
+          "20BAI10133 TRANSCRIPT.pdf",
+          "UG - Curriculum - final.pdf",
+          "20BAI10133 TRANSCRIPT.pdf",
+          "Class XII - Passing Certificate (Chinmay Joshi).pdf"
+        ]
+      },
+      {
+        "question": "What is my date of birth?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "multi-qa-MiniLM-L6-cos-v1",
+    "technique": "recursive",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "chunks": 880,
+    "recall": 0.8,
+    "hits": 12,
+    "answerable": 15,
+    "misses": [
+      {
+        "question": "What was my role at Incedo?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf"
+        ]
+      },
+      {
+        "question": "What are my passing marks in Class X?",
+        "expected": "Class X - mark sheet (Chinmay Joshi).pdf",
+        "returned": [
+          "Class XII - mark sheet (Chinmay Joshi).pdf",
+          "20BAI10133 TRANSCRIPT.pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf",
+          "20BAI10133_ GRADE SHEET.pdf"
+        ]
+      },
+      {
+        "question": "What is my date of birth?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "multi-qa-MiniLM-L6-cos-v1",
+    "technique": "character",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "chunks": 868,
+    "recall": 0.8,
+    "hits": 12,
+    "answerable": 15,
+    "misses": [
+      {
+        "question": "What was my role at Incedo?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf",
+          "Capstone Project Phase-1 Report (Chinmay Joshi).pdf",
+          "UG - Curriculum - final.pdf"
+        ]
+      },
+      {
+        "question": "What are my passing marks in Class X?",
+        "expected": "Class X - mark sheet (Chinmay Joshi).pdf",
+        "returned": [
+          "20BAI10133 TRANSCRIPT.pdf",
+          "Class XII - mark sheet (Chinmay Joshi).pdf",
+          "UG - Transfer Certificate (Chinmay Joshi).pdf",
+          "20BAI10133 TRANSCRIPT.pdf",
+          "UG - Curriculum - final.pdf"
+        ]
+      },
+      {
+        "question": "What is my date of birth?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "BAAI/bge-small-en-v1.5",
+    "technique": "sentence",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "chunks": 971,
+    "recall": 0.8,
+    "hits": 12,
+    "answerable": 15,
+    "misses": [
+      {
+        "question": "What are my passing marks in Class X?",
+        "expected": "Class X - mark sheet (Chinmay Joshi).pdf",
+        "returned": [
+          "Class XII - mark sheet (Chinmay Joshi).pdf",
+          "20BAI10133 TRANSCRIPT.pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "20BAI10133 TRANSCRIPT.pdf",
+          "Class XII - Passing Certificate (Chinmay Joshi).pdf"
+        ]
+      },
+      {
+        "question": "What is my date of birth?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "UG - Transfer Certificate (Chinmay Joshi).pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf"
+        ]
+      },
+      {
+        "question": "What is my email address?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "Capstone Project Phase-2 Report (Chinmay Joshi).pdf",
+          "20BAI10133 TRANSCRIPT.pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "Capstone Project Phase-2 Report (Chinmay Joshi).pdf",
+          "20BAI10133 TRANSCRIPT.pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "multi-qa-MiniLM-L6-cos-v1",
+    "technique": "paragraph",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "chunks": 875,
+    "recall": 0.7333333333333333,
+    "hits": 11,
+    "answerable": 15,
+    "misses": [
+      {
+        "question": "What was my role at Incedo?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf"
+        ]
+      },
+      {
+        "question": "What are my passing marks in Class X?",
+        "expected": "Class X - mark sheet (Chinmay Joshi).pdf",
+        "returned": [
+          "Class XII - mark sheet (Chinmay Joshi).pdf",
+          "20BAI10133 TRANSCRIPT.pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf"
+        ]
+      },
+      {
+        "question": "What is my date of birth?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf"
+        ]
+      },
+      {
+        "question": "What is my email address?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "Capstone Project Phase-2 Report (Chinmay Joshi).pdf",
+          "Capstone Project Phase-2 Report (Chinmay Joshi).pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "model": "all-MiniLM-L6-v2",
+    "technique": "sentence",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "chunks": 971,
+    "recall": 0.6666666666666666,
+    "hits": 10,
+    "answerable": 15,
+    "misses": [
+      {
+        "question": "What was my role at Incedo?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf"
+        ]
+      },
+      {
+        "question": "What is my total number of credits?",
+        "expected": "20BAI10133 TRANSCRIPT.pdf",
+        "returned": [
+          "20BAI10133_ GRADE SHEET.pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "UG - Curriculum - final.pdf",
+          "UG - Curriculum - final.pdf",
+          "20BAI10133_ GRADE SHEET.pdf"
+        ]
+      },
+      {
+        "question": "What are my passing marks in Class X?",
+        "expected": "Class X - mark sheet (Chinmay Joshi).pdf",
+        "returned": [
+          "20BAI10133 TRANSCRIPT.pdf",
+          "UG - Curriculum - final.pdf",
+          "20BAI10133 TRANSCRIPT.pdf",
+          "20BAI10133 TRANSCRIPT.pdf",
+          "Class XII - mark sheet (Chinmay Joshi).pdf"
+        ]
+      },
+      {
+        "question": "What are my passing marks in Class XII?",
+        "expected": "Class XII - mark sheet (Chinmay Joshi).pdf",
+        "returned": [
+          "Class XII - Passing Certificate (Chinmay Joshi).pdf",
+          "20BAI10133 TRANSCRIPT.pdf",
+          "Class X - mark sheet (Chinmay Joshi).pdf",
+          "UG - Curriculum - final.pdf",
+          "Chinmay Varad Joshi (Europass CV).pdf"
+        ]
+      },
+      {
+        "question": "What is my date of birth?",
+        "expected": "Chinmay Varad Joshi (Europass CV).pdf",
+        "returned": [
+          "20BAI10133_ GRADE SHEET.pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "UG - All semester marksheet (Chinmay Joshi).pdf",
+          "20BAI10133_ GRADE SHEET.pdf",
+          "20BAI10133_ GRADE SHEET.pdf"
+        ]
+      }
+    ]
+  }
+]
