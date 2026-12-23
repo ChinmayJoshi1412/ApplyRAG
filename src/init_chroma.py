@@ -12,7 +12,7 @@ client = chromadb.PersistentClient(path=persist_directory)  # Get the directory 
 
 collection = client.get_or_create_collection(name="college_docs", metadata={"hnsw:space": "cosine"})
 
-print("Total chunks:", collection.count())
+# print("Total chunks:", collection.count())
 
 def chunks_per_source():
     result = collection.get(include=["metadatas"])

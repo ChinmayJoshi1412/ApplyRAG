@@ -67,7 +67,7 @@ def pdf_extract_text(pdf_paths):
     """
     pdfs = {}
     for pdf_path in pdf_paths:
-        print(pdf_path)
+        # print(pdf_path)
         pdf_reader = PdfReader(pdf_path)
         pdf_name = pdf_path.name
         page_text = []
@@ -89,7 +89,7 @@ def docx_extract_text(docx_paths):
     """
     docs = {}
     for docx_path in docx_paths:
-        print(docx_path)
+        # print(docx_path)
         doc = Document(docx_path)
         doc_name = docx_path.name
         output = []
@@ -119,11 +119,11 @@ def load_documents(file_paths):
     Args:
         file_paths (iterable[str]): Paths to document files (PDF or DOCX).
     """
-    print(file_paths)
+    # print(file_paths)
     pdf_paths = [path for path in file_paths if path.suffix.lower() == ".pdf"]
     docx_paths = [path for path in file_paths if path.suffix.lower() == ".docx"]
-    print(len(pdf_paths))
-    print(len(docx_paths))
+    # print(len(pdf_paths))
+    # print(len(docx_paths))
     extracted_text = {}
     if pdf_paths:
         extracted_text.update(pdf_extract_text(pdf_paths))
@@ -153,15 +153,15 @@ def ingestion():
     This function handles the extraction, transformation, and loading (ETL) of documents.
     """
     dir_path = os.getenv("DOCUMENTS_DIR")  # Get the directory path from an environment variable
-    print(dir_path)
+    # print(dir_path)
     directory = Path(dir_path)  # Create a Path object for the directory
-    print(dir_path)
+    # print(dir_path)
     embedding_model = init_embedding_model()  # Initialize the embedding model
     # Get only files (excludes subfolders)
     files = [p for p in directory.iterdir() if p.is_file()]
 
     extracted_text = load_documents(files)  # Call the load_documents function to extract text from documents
-    print(f"Extracted text from {len(extracted_text)} documents.")
+    # print(f"Extracted text from {len(extracted_text)} documents.")
     chunk_size = 500
     chunk_overlap = 50
     text_splitter = RecursiveCharacterTextSplitter(

@@ -10,4 +10,5 @@ __pycache__/
 .agents
 .aws
 .codex
-eval_set.json
+eval_set_*.json
+chunking_benchmark.json

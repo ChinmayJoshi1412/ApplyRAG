@@ -6,3 +6,4 @@ python-docx
 pdf2image
 pytesseract
 langchain-text-splitters
+ollama
